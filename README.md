@@ -11,8 +11,8 @@
 -  **교보정보통신 애플 B2B 쇼핑몰 기능 개발** (23.11 ~ 24.01)
 -  **2024년 상반기 H-Mobility Class 수료** (24.03 ~ 24.05)
 -  **2024년 상반기 H-Mobility Class 심화 과정 선발 및 교육 이수** (24.07)
--  **한양대학교 SYDLAB 석사 연구생 활동** (24.07 ~)
--  **한양대학교 대학원 인공지능학과 재학** (24.09 ~)
+-  **한양대학교 SYDLAB 석사 연구생 활동** (24.07 ~ 26.12)
+-  **한양대학교 대학원 인공지능학과 졸업 예정** (24.09 ~ 27.02)
 ### ⭐ Achievement (International Conferences)
 ---
 -  **Gyuri Bae and Chae Eun Rhee, “Dual-Region Preprocessing for Machine-Friendly JPEG Compression”,ITC-CSCC, July 2025**
