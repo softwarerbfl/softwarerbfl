@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover.svg#still">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover-still.svg">
     <img src="assets/cover.svg" width="100%" alt="Gyuri Bae · Computer Vision &amp; Efficient AI">
   </picture>
 </p>
