@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="272" viewBox="0 0 1080 272" role="img" aria-labelledby="title desc">
+  <title id="title">Gyuri Bae · Computer Vision &amp; Efficient AI</title>
+  <desc id="desc">A violet camera and two instant photos floating over a starry sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1=".15" x2="1" y2=".6">
+      <stop stop-color="#302765"/><stop offset=".47" stop-color="#5b46b5"/>
+      <stop offset=".75" stop-color="#9866c1"/><stop offset="1" stop-color="#f09998"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ffd8a6" stop-opacity=".88"/><stop offset=".52" stop-color="#ff978b" stop-opacity=".5"/><stop offset="1" stop-color="#e576ba" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waves">
+      <stop stop-color="#7968ec"/><stop offset=".47" stop-color="#c993ef"/><stop offset="1" stop-color="#ffbf96"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8869de"/><stop offset=".55" stop-color="#ff9ba0"/><stop offset="1" stop-color="#ffe6a5"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#6286f6"/><stop offset="1" stop-color="#8bf8e8"/>
+    </linearGradient>
+    <linearGradient id="case" x1=".1" y1="0" x2=".85" y2="1">
+      <stop stop-color="#aa90ff"/><stop offset="1" stop-color="#7160cf"/>
+    </linearGradient>
+    <radialGradient id="lens" cx=".32" cy=".28" r=".8">
+      <stop stop-color="#83f0ff"/><stop offset=".36" stop-color="#5a7aff"/><stop offset=".77" stop-color="#492685"/><stop offset="1" stop-color="#b86deb"/>
+    </radialGradient>
+    <path id="spark" d="M0-12C1.6-3.1 3-1.6 12 0 3 1.6 1.6 3.1 0 12-1.6 3.1-3 1.6-12 0-3-1.6-1.6-3.1 0-12Z"/>
+    <clipPath id="sunset"><path d="M0 0H1080V225C920 276 778 176 553 212S228 261 0 213Z"/></clipPath>
+    <clipPath id="frame"><rect width="1080" height="272" rx="22"/></clipPath>
+    <style>
+      .ink {stroke:#231f50;stroke-linejoin:round;stroke-linecap:round;stroke-width:4.5}
+      .thin {stroke-width:2.6}
+      .star {transform-box:fill-box;transform-origin:center;animation:shine 4s ease-in-out infinite}
+      .late {animation-delay:-2.1s}
+      .camera {animation:float 7s ease-in-out infinite}
+      @keyframes shine {0%,100%{opacity:.72;transform:scale(.8)}50%{opacity:1;transform:scale(1.12)}}
+      @keyframes float {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+      @media (prefers-reduced-motion:reduce) {.camera,.star{animation:none}}
+      @media (max-width:540px) {
+        .name {font-size:104px;transform:translate(-24px,-6px)}
+        .role {font-size:36px;letter-spacing:0;transform:translate(-31px,6px)}
+        .accent {display:none}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#waves)" opacity=".34" d="M0 0H1080V239C870 287 664 191 435 236S89 240 0 224Z"/>
+    <path fill="url(#waves)" opacity=".68" d="M0 0H1080V218C923 187 812 269 611 236S246 201 0 249Z"/>
+    <path fill="url(#sky)" d="M0 0H1080V225C920 276 778 176 553 212S228 261 0 213Z"/>
+    <ellipse cx="947" cy="128" rx="348" ry="200" fill="url(#haze)" clip-path="url(#sunset)"/>
+    <g fill="#fff" opacity=".7">
+      <circle cx="38" cy="123" r="1.8"/><circle cx="168" cy="31" r="1.7"/><circle cx="297" cy="44" r="1.4"/>
+      <circle cx="436" cy="39" r="2"/><circle cx="502" cy="135" r="1.7"/><circle cx="557" cy="83" r="2.2"/>
+      <circle cx="640" cy="34" r="2.6"/><circle cx="585" cy="166" r="1.6"/><circle cx="687" cy="192" r="1.8"/>
+      <circle cx="745" cy="43" r="1.5"/><circle cx="951" cy="22" r="1.6"/><circle cx="1049" cy="183" r="2.3"/>
+      <circle cx="1008" cy="93" r="1.9"/><circle cx="918" cy="210" r="1.8"/><circle cx="360" cy="212" r="2.2"/>
+      <circle cx="235" cy="201" r="1.2"/><circle cx="86" cy="191" r="1.5"/>
+    </g>
+    <g fill="none" stroke="#fff8ee" stroke-width="1.4">
+      <path d="M562 201C639 199 689 34 823 47S958 172 1110 85" opacity=".29" stroke-dasharray="4 8"/>
+      <ellipse cx="808" cy="132" rx="236" ry="49" transform="rotate(-12 808 132)" opacity=".46"/>
+    </g>
+    <g fill="#fff6d8">
+      <use xlink:href="#spark" transform="translate(58 51) scale(.62)"/>
+      <use xlink:href="#spark" class="accent" transform="translate(532 187) scale(.76)"/>
+      <use xlink:href="#spark" transform="translate(609 74) scale(.5)"/>
+      <use xlink:href="#spark" transform="translate(794 25) scale(.62)"/>
+      <use xlink:href="#spark" transform="translate(1023 52) scale(.87)"/>
+      <g transform="translate(969 177)"><use xlink:href="#spark" class="star"/></g>
+      <g transform="translate(668 181)"><use xlink:href="#spark" class="star late"/></g>
+    </g>
+    <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+      <text class="name" x="79" y="127" font-size="92" letter-spacing="-3.9" font-weight="750" fill="#ffffff">Gyuri Bae</text>
+      <text class="role" x="84" y="174" font-size="27" letter-spacing=".4" font-weight="500" fill="#f1edff">Computer Vision &amp; Efficient AI</text>
+    </g>
+    <g class="accent" transform="translate(503 63)" fill="#ffe188"><use xlink:href="#spark" class="star"/></g>
+    <use class="accent" xlink:href="#spark" fill="#ffbcae" transform="translate(519 48) scale(.44)"/>
+    <!-- Two instant prints -->
+    <g class="ink" transform="translate(637 66) rotate(-15 67 59)">
+      <rect width="128" height="120" x="3" y="5" rx="7" fill="#433678" opacity=".65"/>
+      <rect width="128" height="120" rx="7" fill="#fff7e4"/>
+      <rect x="10" y="10" width="108" height="86" class="thin" fill="url(#mountain)"/>
+      <circle cx="39" cy="35" r="13" fill="#ffe796" stroke="none"/>
+      <path d="M11 75 40 52 60 66 90 36 116 72V94H11Z" fill="#9c65cb" stroke="none"/>
+      <path d="M11 84 33 67 56 79 87 54 116 83V94H11Z" fill="#49337d" stroke="none"/>
+      <path d="M18 106H42" stroke-width="3" stroke="#d0afe2"/>
+    </g>
+    <g class="ink" transform="translate(848 30) rotate(15 65 62)">
+      <rect x="3" y="5" width="128" height="130" rx="7" fill="#3f337d" opacity=".6"/>
+      <rect width="128" height="130" rx="7" fill="#fff8ea"/>
+      <rect x="10" y="10" width="108" height="95" fill="url(#sea)" class="thin"/>
+      <circle cx="89" cy="35" r="14" fill="#fff4bb" stroke="none"/>
+      <path d="M12 78V61L46 38 72 61 88 56 117 72V86Z" fill="#5d74d6" stroke="none"/>
+      <path d="M11.5 67Q35 60 66 71T116.5 72V103H11.5Z" fill="#387dba" stroke="none"/>
+      <path d="M73 80H111M85 87H101M78 94H88" stroke="#85ede2" class="thin"/>
+      <path d="M92 117H110" stroke-width="3" stroke="#d0afe2"/>
+    </g>
+    <!-- Camera, controls and optical glass -->
+    <g class="camera">
+      <g class="ink" transform="translate(692 76) rotate(6 108 70)">
+        <rect x="3" y="8" width="213" height="140" rx="22" fill="#3a2f68"/>
+        <rect x="19" y="-11" width="36" height="20" rx="6" fill="#ff9866"/>
+        <path d="M66 4 79-16Q82-21 89-21H143Q150-21 153-16L166 4" fill="#fceada"/>
+        <rect x="0" y="0" width="213" height="140" rx="19" fill="#fff4df"/>
+        <path d="M2 40H211V118H2Z" stroke-width="3.8" fill="url(#case)"/>
+        <path d="M4 48H208" stroke="#d5bdff" stroke-width="3"/>
+        <rect x="17" y="14" width="35" height="13" rx="4" fill="#ffba74" class="thin"/>
+        <circle cx="64" cy="20" r="4.2" fill="#f0717d" class="thin"/>
+        <rect x="162" y="10" width="35" height="21" rx="5" fill="#4f4279" stroke-width="3.4"/>
+        <rect x="168" y="15" width="22" height="11" rx="3" fill="#91ede8" stroke="none"/>
+        <path d="M19 66H36M19 76H36M19 86H36M19 96H36" stroke="#45377d" stroke-width="4"/>
+        <path d="M181 61V91" stroke="#ffc384" stroke-width="7"/>
+        <path d="M193 61V91" stroke="#ff9ba2" stroke-width="7"/>
+        <g transform="translate(109 75)">
+          <circle cx="2" cy="4" r="59" fill="#42396d"/>
+          <circle r="59" fill="#ffe7cb"/>
+          <circle r="49" fill="#6760af"/>
+          <circle r="40" fill="url(#lens)" stroke-width="4"/>
+          <circle r="23" fill="#201a52" stroke-width="3.2"/>
+          <circle cx="-12" cy="-16" r="11.5" stroke="none" fill="#e2ffff"/>
+          <circle cx="13" cy="14" r="5.5" stroke="none" fill="#998bfe"/>
+          <path d="M-31 4A32 32 0 0 0-16 28" fill="none" stroke="#a49cff" stroke-width="3"/>
+          <path d="M15-31Q26-26 31-14" fill="none" stroke="#ffaba6" stroke-width="4.5"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(915 84)" fill="#fff9c2"><use xlink:href="#spark" class="star late" transform="scale(1.2)"/></g>
+    <g fill="#fff"><use xlink:href="#spark" transform="translate(930 69) scale(.5)"/></g>
+    <use xlink:href="#spark" transform="translate(619 144) scale(.73)" fill="#fff5c3"/>
+  </g>
+</svg>
